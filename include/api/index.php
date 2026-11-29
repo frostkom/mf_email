@@ -301,7 +301,7 @@ if(is_user_logged_in())
 
 						foreach($result as $r)
 						{
-							$post_title = $r->post_title;
+							$post_title = esc_attr($r->post_title);
 							$post_guid = $r->guid;
 
 							$arr_attachments[] = array(
