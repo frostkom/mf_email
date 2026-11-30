@@ -118,7 +118,7 @@ class rcube_imap
 	const NONEXISTENT   = 7;
 	const CONTACTADMIN  = 8;
 
-	var $_msg_uid;
+	public $_msg_uid;
 
 	/**
 	 * Object constructor.
@@ -4708,25 +4708,25 @@ class rcube_imap
  */
 class rcube_message_part
 {
-	var $mime_id = '';
-	var $ctype_primary = 'text';
-	var $ctype_secondary = 'plain';
-	var $mimetype = 'text/plain';
-	var $disposition = '';
-	var $filename = '';
-	var $encoding = '8bit';
-	var $charset = '';
-	var $size = 0;
-	var $headers = array();
-	var $d_parameters = array();
-	var $ctype_parameters = array();
+	public $mime_id = '';
+	public $ctype_primary = 'text';
+	public $ctype_secondary = 'plain';
+	public $mimetype = 'text/plain';
+	public $disposition = '';
+	public $filename = '';
+	public $encoding = '8bit';
+	public $charset = '';
+	public $size = 0;
+	public $headers = array();
+	public $d_parameters = array();
+	public $ctype_parameters = array();
 
-	var $type;
-	var $body;
-	var $parts;
-	var $content_id;
-	var $replaces;
-	var $real_mimetype;
+	public $type;
+	public $body;
+	public $parts;
+	public $content_id;
+	public $replaces;
+	public $real_mimetype;
 
 	function __clone()
 	{

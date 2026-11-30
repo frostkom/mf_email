@@ -58,7 +58,7 @@ class rcube_mail_header
 	public $others = [];
 	public $flags = [];
 
-	var $structure;
+	public $structure;
 }
 
 // For backward compatibility with cached messages (#1486602)
@@ -115,7 +115,7 @@ class rcube_imap_generic
 	const COMMAND_CAPABILITY = 2;
 	const COMMAND_LASTLINE   = 4;
 
-	var $user;
+	public $user;
 
 	/**
 	 * Object constructor

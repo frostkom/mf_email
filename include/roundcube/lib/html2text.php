@@ -112,7 +112,7 @@ class html2text
 	 *  @var string $html
 	 *  @access public
 	 */
-	var $html;
+	public $html;
 
 	/**
 	 *  Contains the converted, formatted text.
@@ -120,7 +120,7 @@ class html2text
 	 *  @var string $text
 	 *  @access public
 	 */
-	var $text;
+	public $text;
 
 	/**
 	 *  Maximum width of the formatted text, in columns.
@@ -131,7 +131,7 @@ class html2text
 	 *  @var integer $width
 	 *  @access public
 	 */
-	var $width = 70;
+	public $width = 70;
 
 	/**
 	 *  List of preg* regular expression patterns to search for,
@@ -141,7 +141,7 @@ class html2text
 	 *  @access public
 	 *  @see $replace
 	 */
-	var $search = array(
+	public $search = array(
 		"/\r/",								  // Non-legal carriage return
 		"/[\n\t]+/",							 // Newlines and tabs
 		'/<script[^>]*>.*?<\/script>/i',		 // <script>s -- which strip_tags supposedly has problems with
@@ -168,7 +168,7 @@ class html2text
 	 *  @access public
 	 *  @see $search
 	 */
-	var $replace = array(
+	public $replace = array(
 		'',									 // Non-legal carriage return
 		' ',									// Newlines and tabs
 		'',									 // <script>s -- which strip_tags supposedly has problems with
@@ -196,7 +196,7 @@ class html2text
 	 *  @access public
 	 *  @see $ent_replace
 	 */
-	var $ent_search = array(
+	public $ent_search = array(
 		'/&(nbsp|#160);/i',					  // Non-breaking space
 		'/&(quot|rdquo|ldquo|#8220|#8221|#147|#148);/i',
 										 // Double quotes
@@ -222,7 +222,7 @@ class html2text
 	 *  @access public
 	 *  @see $ent_search
 	 */
-	var $ent_replace = array(
+	public $ent_replace = array(
 		' ',									// Non-breaking space
 		'"',									// Double quotes
 		"'",									// Single quotes
@@ -247,7 +247,7 @@ class html2text
 	 *  @var array $callback_search
 	 *  @access public
 	 */
-	var $callback_search = array(
+	public $callback_search = array(
 		'/<(a) [^>]*href=("|\')([^"\']+)\2[^>]*>(.*?)<\/a>/i', // <a href="">
 		'/<(h)[123456]( [^>]*)?>(.*?)<\/h[123456]>/i',		 // h1 - h6
 		'/<(b)( [^>]*)?>(.*?)<\/b>/i',						 // <b>
@@ -263,7 +263,7 @@ class html2text
 	*  @access public
 	*  @see $pre_replace
 	*/
-	var $pre_search = array(
+	public $pre_search = array(
 		"/\n/",
 		"/\t/",
 		'/ /',
@@ -278,7 +278,7 @@ class html2text
 	 *  @access public
 	 *  @see $pre_search
 	 */
-	var $pre_replace = array(
+	public $pre_replace = array(
 		'<br>',
 		'&nbsp;&nbsp;&nbsp;&nbsp;',
 		'&nbsp;',
@@ -293,7 +293,7 @@ class html2text
 	 *  @access public
 	 *  @see set_allowed_tags()
 	 */
-	var $allowed_tags = '';
+	public $allowed_tags = '';
 
 	/**
 	 *  Contains the base URL that relative links should resolve to.
@@ -301,7 +301,7 @@ class html2text
 	 *  @var string $url
 	 *  @access public
 	 */
-	var $url;
+	public $url;
 
 	/**
 	 *  Indicates whether content in the $html variable has been converted yet.
@@ -310,7 +310,7 @@ class html2text
 	 *  @access private
 	 *  @see $html, $text
 	 */
-	var $_converted = false;
+	public $_converted = false;
 
 	/**
 	 *  Contains URL addresses from links to be rendered in plain text.
@@ -319,7 +319,7 @@ class html2text
 	 *  @access private
 	 *  @see _build_link_list()
 	 */
-	var $_link_list = [];
+	public $_link_list = [];
 
 	/**
 	 * Boolean flag, true if a table of link URLs should be listed after the text.
@@ -328,9 +328,9 @@ class html2text
 	 * @access private
 	 * @see html2text()
 	 */
-	var $_do_links = true;
+	public $_do_links = true;
 
-	var $pre_content;
+	public $pre_content;
 
 	/**
 	 *  Constructor.
